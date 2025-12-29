@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clefairy Evolution Line JP Card Checklist</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .stats {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 18px;
+            color: #666;
+        }
+        .reset-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .reset-btn:hover {
+            background-color: #da190b;
+        }
+        table {
+            width: 100%;
+            background-color: white;
+            border-collapse: collapse;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+            font-weight: bold;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        .checked {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Clefairy Evolution Line (JP) Card Checklist</h1>
+    <div class="stats">
+        <span id="progress">0 / 47 cards collected</span>
+    </div>
+    <button class="reset-btn" onclick="resetChecklist()">Reset All</button>
+    <table>
+        <thead>
+            <tr>
+                <th>Set, Number & Rarity</th>
+                <th style="width: 60px; text-align: center;">✓</th>
+            </tr>
+        </thead>
+        <tbody id="cardList">
+            <tr><td>Base Set (Japanese) - 035 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Base Set (Japanese) - Clefairy Doll - Rare</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Shiny Star V - 65/190 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Gym Heroes (Japanese) - Erika's Clefairy - 035 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Neo Genesis (Japanese) - 035 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Dark Phantasma - 019/071 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>EX FireRed & LeafGreen (Japanese) - 065/082 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Dream League - 035/049 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Dream League - Lillie's Clefairy Doll - 043/049 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Dream League - Lillie's Clefairy Doll - 074/049 - Secret Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Legendary Heartbeat - 023/076 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rebellion Crash - 039/096 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Plasma Gale - 051/070 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rising Fist - 065/096 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Night Unison - 032/055 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>20th Anniversary - 061/087 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Expedition (Japanese) - 028/128 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon 151 - 035/165 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon 151 - 035/165 - Common Master Ball Reverse Holo</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon 151 - 035/165 - Common Reverse Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Star Birth - 041/100 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Mask of Change - 045/101 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Scarlet & Violet Promo JP - 075/SV-P - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>SV: ex Start Decks - 047/139</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>XY Promos (JP) - 014/XY-P - Common Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>HeartGold Collection - 050/070 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>HeartGold Collection - 050/070 - Common Reverse Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Sun & Moon Family Pokemon Card Game - 029/051</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rage of the Broken (Sky, Heavens) - 061/080 - Common Unlimited</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rage of the Broken (Sky, Heavens) - 061/080 - Common 1st Edition</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Sun & Moon Promos JP - 301/SM-P - Promo</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Vending Series 1 (Blue) - 035 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon Monsters Carddass - 035 - Common Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Unnumbered Promos (1997) - Pikachu, Jigglypuff, and Clefairy [Jumbo]</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Trading Card Game Classic (Japanese) - 013/032 - Common Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Battle Partners - Lillie's Clefairy ex - 033/100 - Double Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Battle Partners - Lillie's Clefairy ex - 115/100 - Super Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Battle Partners - Lillie's Clefairy ex - 126/100 - Special Art Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Shining Darkness</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Tamamushi City Gym Deck - Erika's Clefairy - 035 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Islands Await You - 035/050 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>BANDAI Pokemon Carddass - 035 - Common (Green)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>BANDAI Pokemon Carddass - 035 - Common (Red)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Topsun - 035 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Topsun - 035 - Common (Blue Back)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Topsun - 035 - Common (Green Back)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>MEGA Dream ex - Lillie's Clefairy ex - 060/193 - Double Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Jungle (Japanese) - Clefable - 36 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Shiny Star V - Clefable - 66/190 - Common Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Gym Heroes (Japanese) - Erika's Clefable - 036 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Dark Phantasma - Clefable - 020/071 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>EX FireRed & LeafGreen (Japanese) - Clefable ex - 066/082 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Legendary Heartbeat - Clefable - 024/076 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rebellion Crash - Clefable - 040/096 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Plasma Gale - Clefable - 052/070 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rising Fist - Clefable - 066/096 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Night Unison - Clefable - 033/055 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Expedition (Japanese) - Clefable - 093/128 - Rare</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Expedition (Japanese) - Clefable - 125/128 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon VS - Whitney's Clefable - 014/141 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon 151 - Clefable - 036/165 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon 151 - Clefable - 036/165 - Uncommon Master Ball Reverse Holo</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon 151 - Clefable - 036/165 - Uncommon Reverse Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Star Birth - Clefable - 042/100 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Mask of Change - Clefable - 046/101 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>SV: ex Start Decks - Clefable ex - 048/139 - Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>HeartGold Collection - Clefable - 051/070 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>HeartGold Collection - Clefable - 051/070 - Rare Reverse Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Sun & Moon Family Pokemon Card Game - Clefable - 030/051</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rage of the Broken (Sky, Heavens) - Clefable - 062/080 - Uncommon Unlimited</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Rage of the Broken (Sky, Heavens) - Clefable - 062/080 - Uncommon 1st Edition</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Pokemon Monsters Carddass - Clefable - 036 - Rare</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Trading Card Game Classic (Japanese) - Clefable - 014/032 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Islands Await You - Clefable - 036/050 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>BANDAI Pokemon Carddass - Clefable - 036 - Rare (Green)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>BANDAI Pokemon Carddass - Clefable - 036 - Rare (Red)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Topsun - Clefable - 036 - Uncommon</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Topsun - Clefable - 036 - Uncommon (Blue Back)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Topsun - Clefable - 036 - Uncommon (Green Back)</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>25th Anniversary Promo (JP) - Cleffa - 009/025 - Common Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Tag Team GX All Stars - Togepi & Cleffa & Igglybuff GX - 094/173 - Ultra Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Tag Team GX All Stars - Cleffa - 096/173 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Tag Team GX All Stars - Cleffa - 096/173 - Common Reverse Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Tag Team GX All Stars - Togepi & Cleffa & Igglybuff GX - 185/173 - Secret Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Tag Team GX All Stars - Togepi & Cleffa & Igglybuff GX - 186/173 - Secret Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Tag Team GX All Stars - Togepi & Cleffa & Igglybuff GX - 218/173 - Secret Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Neo Genesis (Japanese) - Cleffa - 173 - Rare</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>EX Unseen Forces (Japanese) - Cleffa - 081/106 - Rare</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Double Blaze - Cleffa - 064/095 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Split Earth - Cleffa - 066/088 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Ruler of the Black Flame - Cleffa - 042/108 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Ruler of the Black Flame - Cleffa - 113/108 - Art Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Shiny Treasure ex - Cleffa - 077/190 - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Shiny Treasure ex - Cleffa - 077/190 - Common Reverse Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Shiny Treasure ex - Cleffa - 255/190 - Shiny Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Scarlet & Violet Promo JP - Cleffa - 092/SV-P - Common</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>HeartGold Collection - Cleffa - 049/070 - Rare Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>HeartGold Collection - Cleffa - 049/070 - Rare Reverse Holofoil</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+            <tr><td>Unnumbered Promos (2000) - Cleffa Corocoro 2000 - 173 - Promo</td><td style="text-align: center;"><input type="checkbox"></td></tr>
+        </tbody>
+    </table>
+
+    <script>
+        const STORAGE_KEY = 'clefairy_checklist';
+        const totalCards = 99;
+
+        // Load saved state from localStorage
+        function loadState() {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) {
+                const checkedCards = JSON.parse(saved);
+                applyCheckedState(checkedCards);
+            }
+            updateProgress();
+        }
+
+        // Apply checked state to checkboxes
+        function applyCheckedState(checkedCards) {
+            const rows = document.querySelectorAll('#cardList tr');
+            rows.forEach((row, index) => {
+                const checkbox = row.querySelector('input[type="checkbox"]');
+                const cardName = row.querySelector('td:first-child');
+                
+                if (checkedCards[index]) {
+                    checkbox.checked = true;
+                    cardName.classList.add('checked');
+                }
+            });
+        }
+
+        // Save state to localStorage
+        function saveState() {
+            const checkedCards = {};
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            
+            checkboxes.forEach((checkbox, index) => {
+                if (checkbox.checked) {
+                    checkedCards[index] = true;
+                }
+            });
+            
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedCards));
+            updateProgress();
+        }
+
+        // Update progress counter
+        function updateProgress() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            const checked = Array.from(checkboxes).filter(cb => cb.checked).length;
+            document.getElementById('progress').textContent = `${checked} / ${totalCards} cards collected`;
+        }
+
+        // Reset all checkboxes
+        function resetChecklist() {
+            if (confirm('Are you sure you want to reset all your progress?')) {
+                localStorage.removeItem(STORAGE_KEY);
+                const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+                checkboxes.forEach(checkbox => {
+                    checkbox.checked = false;
+                    const cardName = checkbox.closest('tr').querySelector('td:first-child');
+                    cardName.classList.remove('checked');
+                });
+                updateProgress();
+            }
+        }
+
+        // Set up event listeners
+        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+        checkboxes.forEach((checkbox) => {
+            checkbox.addEventListener('change', function() {
+                const row = this.closest('tr');
+                const cardName = row.querySelector('td:first-child');
+                
+                if (this.checked) {
+                    cardName.classList.add('checked');
+                } else {
+                    cardName.classList.remove('checked');
+                }
+                
+                saveState();
+            });
+        });
+
+        // Load state when page loads
+        loadState();
+    </script>
+</body>
+</html>
